@@ -1,0 +1,190 @@
+{
+  "model_version": "logistic_regression-v1.0.0",
+  "selected_model": "logistic_regression",
+  "trained_at": "2026-12-03T15:19:19.921012+00:00",
+  "dataset_path": "V:\\ner-landslide-system\\ner-landslide-system\\datasets\\synthetic_ner_landslide_dev.csv",
+  "is_synthetic_dev_dataset": true,
+  "disclaimer": "Trained on a synthetic demonstration dataset for development and academic prototype evaluation only. Not validated for real-world emergency warning.",
+  "split_strategy": "group_shuffle_by_station",
+  "train_rows": 1136,
+  "test_rows": 364,
+  "feature_columns": [
+    "rainfall",
+    "soil_moisture",
+    "temperature",
+    "humidity",
+    "ground_movement"
+  ],
+  "risk_classes": [
+    "Low Risk",
+    "Medium Risk",
+    "High Risk"
+  ],
+  "evaluation": {
+    "logistic_regression": {
+      "accuracy": 0.8407,
+      "precision_macro": 0.8311,
+      "recall_macro": 0.851,
+      "f1_macro": 0.8394,
+      "precision_weighted": 0.8411,
+      "recall_weighted": 0.8407,
+      "f1_weighted": 0.8398,
+      "high_risk_recall": 0.9062,
+      "high_risk_f1": 0.8467,
+      "selection_score": 0.873,
+      "per_class": {
+        "Low Risk": {
+          "precision": 0.8805,
+          "recall": 0.8861,
+          "f1_score": 0.8833,
+          "support": 158
+        },
+        "Medium Risk": {
+          "precision": 0.8182,
+          "recall": 0.7606,
+          "f1_score": 0.7883,
+          "support": 142
+        },
+        "High Risk": {
+          "precision": 0.7945,
+          "recall": 0.9062,
+          "f1_score": 0.8467,
+          "support": 64
+        }
+      },
+      "confusion_matrix_labels": [
+        "Low Risk",
+        "Medium Risk",
+        "High Risk"
+      ],
+      "confusion_matrix": [
+        [
+          140,
+          18,
+          0
+        ],
+        [
+          19,
+          108,
+          15
+        ],
+        [
+          0,
+          6,
+          58
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Low Risk       0.88      0.89      0.88       158\n Medium Risk       0.82      0.76      0.79       142\n   High Risk       0.79      0.91      0.85        64\n\n    accuracy                           0.84       364\n   macro avg       0.83      0.85      0.84       364\nweighted avg       0.84      0.84      0.84       364\n"
+    },
+    "decision_tree": {
+      "accuracy": 0.8187,
+      "precision_macro": 0.8176,
+      "recall_macro": 0.8274,
+      "f1_macro": 0.8221,
+      "precision_weighted": 0.8178,
+      "recall_weighted": 0.8187,
+      "f1_weighted": 0.818,
+      "high_risk_recall": 0.875,
+      "high_risk_f1": 0.8485,
+      "selection_score": 0.8481,
+      "per_class": {
+        "Low Risk": {
+          "precision": 0.85,
+          "recall": 0.8608,
+          "f1_score": 0.8553,
+          "support": 158
+        },
+        "Medium Risk": {
+          "precision": 0.7794,
+          "recall": 0.7465,
+          "f1_score": 0.7626,
+          "support": 142
+        },
+        "High Risk": {
+          "precision": 0.8235,
+          "recall": 0.875,
+          "f1_score": 0.8485,
+          "support": 64
+        }
+      },
+      "confusion_matrix_labels": [
+        "Low Risk",
+        "Medium Risk",
+        "High Risk"
+      ],
+      "confusion_matrix": [
+        [
+          136,
+          22,
+          0
+        ],
+        [
+          24,
+          106,
+          12
+        ],
+        [
+          0,
+          8,
+          56
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Low Risk       0.85      0.86      0.86       158\n Medium Risk       0.78      0.75      0.76       142\n   High Risk       0.82      0.88      0.85        64\n\n    accuracy                           0.82       364\n   macro avg       0.82      0.83      0.82       364\nweighted avg       0.82      0.82      0.82       364\n"
+    },
+    "random_forest": {
+      "accuracy": 0.8379,
+      "precision_macro": 0.8337,
+      "recall_macro": 0.8434,
+      "f1_macro": 0.8382,
+      "precision_weighted": 0.8379,
+      "recall_weighted": 0.8379,
+      "f1_weighted": 0.8377,
+      "high_risk_recall": 0.875,
+      "high_risk_f1": 0.8485,
+      "selection_score": 0.8566,
+      "per_class": {
+        "Low Risk": {
+          "precision": 0.879,
+          "recall": 0.8734,
+          "f1_score": 0.8762,
+          "support": 158
+        },
+        "Medium Risk": {
+          "precision": 0.7986,
+          "recall": 0.7817,
+          "f1_score": 0.79,
+          "support": 142
+        },
+        "High Risk": {
+          "precision": 0.8235,
+          "recall": 0.875,
+          "f1_score": 0.8485,
+          "support": 64
+        }
+      },
+      "confusion_matrix_labels": [
+        "Low Risk",
+        "Medium Risk",
+        "High Risk"
+      ],
+      "confusion_matrix": [
+        [
+          138,
+          20,
+          0
+        ],
+        [
+          19,
+          111,
+          12
+        ],
+        [
+          0,
+          8,
+          56
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n    Low Risk       0.88      0.87      0.88       158\n Medium Risk       0.80      0.78      0.79       142\n   High Risk       0.82      0.88      0.85        64\n\n    accuracy                           0.84       364\n   macro avg       0.83      0.84      0.84       364\nweighted avg       0.84      0.84      0.84       364\n"
+    }
+  }
+}
